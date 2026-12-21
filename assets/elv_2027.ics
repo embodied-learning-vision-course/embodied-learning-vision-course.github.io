@@ -24,235 +24,190 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elv2027-week1@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270119T144500
 DTEND;TZID=America/New_York:20270119T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 1: Introduction: Embodied AI & Always-Learning World-Mo
- del Agents
-DESCRIPTION:Topics: Why embodied AI breaks the train-then-freeze foundation
-  model recipe\; Three regimes: Train-then-Freeze (VLAs) vs. Always-Accumul
- ating (Agentic LLMs) vs. Always-Learning (JEPA World Models)\; Course blue
- print — an Always-Learning Embodied Architecture: Perceive → JEPA Late
- nt World Model → Plan + Explore → Self & Context Model\nLab 1: NYU Tor
- ch / HPC Cluster\, SLURM & Research/Eval Workflow (Anjali Gupta)\nMileston
- e: Week 1 Intake Survey due Jan 22\nCourse site: https://elvcourse.org/con
- tent
+SUMMARY:ELV 2027 Wk 1: Introduction and Embodied Architectures
+DESCRIPTION:Topics: Embodied learning vs. train-then-freeze foundation mode
+ ls\; Always-learning architecture: Perceive\, JEPA World Model\, Plan and 
+ Explore\, Self and Context Model\; JEPA world models\, VLAs\, and agentic 
+ robotics\nLab 1: NYU Torch / HPC Cluster (Anjali Gupta)\nCourse site: http
+ s://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week2@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270126T144500
 DTEND;TZID=America/New_York:20270126T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 2: Foundations I: Generative & Structured Models
-DESCRIPTION:Topics: Structured outputs and energy-based models (EBMs)\; Aut
- oregressive modeling\, normalizing flows\, and denoising diffusion\; Flow 
- matching and multimodal continuous action distributions\nLab 2: Embodied S
- imulators & Generative Action Policy (Diffusion / Flow Matching) (Jack Lu)
- \nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 2: Generative and Structured Models
+DESCRIPTION:Topics: Energy-based models and structured outputs\; Autoregres
+ sive models and normalizing flows\; Diffusion models and flow matching\nLa
+ b 2: Embodied Simulators and Diffusion Policies (Jack Lu)\nCourse site: ht
+ tps://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week3@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270202T144500
 DTEND;TZID=America/New_York:20270202T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 3: [Quick Exam 1] Foundations II: 3D Vision\, Geometry 
- & Spatial Mapping
-DESCRIPTION:Quick Exam 1: 2:45–3:05pm (20 min) — Covers Weeks 1–2 lec
- tures & readings\nPacing: 20m Exam 1 + 90m Lecture + 10m Break + 60m Lab 3
- \nTopics: 3D network inductive biases: BEV\, point clouds\, equivariance\,
-  sensor fusion\; Physical grounding: depth\, optical flow\, pose\, and sel
- f-supervised geometry\; 3D foundation models and persistent spatial state 
- (DUSt3R\, CUT3R\, VGGT)\nLab 3: 3D Foundation Models & Spatial Grounding i
- n Simulation (Anjali Gupta)\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 3: [Quick Exam 1] 3D Vision\, Geometry\, and Mapping
+DESCRIPTION:Quick Exam 1: 2:45-3:05pm (Weeks 1-2)\nTopics: 3D network desig
+ ns\, BEV\, point clouds\, and equivariance\; Self-supervised depth\, optic
+ al flow\, and mapping\; 3D foundation models and persistent state (DUSt3R\
+ , CUT3R\, VGGT)\nLab 3: 3D Foundation Models and Spatial Grounding (Anjali
+  Gupta)\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week4@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270209T144500
 DTEND;TZID=America/New_York:20270209T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 4: Foundations III: Self-Supervised Visual & Video Lear
- ning (SSL → JEPA)
-DESCRIPTION:Topics: Contrastive learning\, distillation (DINO / DINOv2)\, a
- nd masked autoencoders (MAE)\; Object discovery and scene-grounded video r
- epresentations\; Joint-Embedding Predictive Architectures: I-JEPA → V-JE
- PA → V-JEPA 2\nLab 4: Video SSL & Representation Probing (DINOv2 / V-JEP
- A Features) (Jack Lu)\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 4: Self-Supervised Visual and Video Learning
+DESCRIPTION:Topics: Contrastive learning\, DINOv2\, and MAE\; Object discov
+ ery and video representations\; I-JEPA\, V-JEPA\, and V-JEPA 2\nLab 4: Vid
+ eo SSL and JEPA Probing (Jack Lu)\nCourse site: https://elvcourse.org/cont
+ ent
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week5@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:ELV 2027 (Week 5): Legislative Monday — No Class
-DESCRIPTION:NYU follows a Monday schedule\; no Tuesday class.
+SUMMARY:ELV 2027 (Week 5): Legislative Monday (No Class)
+DESCRIPTION:Legislative Monday (No Class)
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week6@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270223T144500
 DTEND;TZID=America/New_York:20270223T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 6: [Quick Exam 2] JEPA & Embodied World Models: Latent 
- Prediction and Planning
-DESCRIPTION:Quick Exam 2: 2:45–3:05pm (20 min) — Covers Weeks 3–4 lec
- tures & readings\nPacing: 20m Exam 2 + 90m Lecture + 10m Break + 60m Lab 5
- \nTopics: Pixel/video world models (Dreamer\, DIAMOND\, Cosmos\, Genie) vs
- . latent JEPA world models (DINO-WM\, V-JEPA 2)\; Action-conditioned laten
- t dynamics\, latent motion tokens\, and the content-geometry tradeoff\; Pl
- anning in representation space (MPC/CEM\, energy landscapes\, WM-MPC polic
- y distillation)\nLab 5: Seeing → World Modeling: Minimal Latent World Mo
- del + CEM Planning (Anjali Gupta)\nMilestone: Team Formation (16 teams of 
- 3) & Seminar Track Sign-Up due\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 6: [Quick Exam 2] JEPA World Models and Latent Planning
+DESCRIPTION:Quick Exam 2: 2:45-3:05pm (Weeks 3-4)\nTopics: Pixel/video worl
+ d models vs. latent JEPA world models\; Action-conditioned dynamics\, late
+ nt motion tokens\, and latent maps\; MPC/CEM planning in latent space and 
+ policy distillation\nLab 5: Seeing to World Modeling (Anjali Gupta)\nMiles
+ tone: Team and seminar sign-up due\nCourse site: https://elvcourse.org/con
+ tent
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week7@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270302T144500
 DTEND;TZID=America/New_York:20270302T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 7: Guest Lecture & Tutorial: jepa-agent — Open-Source
-  JEPA World Models
+SUMMARY:ELV 2027 Wk 7: jepa-agent: Open-Source JEPA World Models
 DESCRIPTION:Guest Speaker: Ying Wang\nTopics: Architecture\, representation
-  geometry\, and latent planning in jepa-agent\; Closed-loop test-time adap
- tation (AdaJEPA) and scaling across embodied tasks\; Building research pro
- jects on the open-source jepa-agent library\nLab Guest Lab A: Hands-On jep
- a-agent Tutorial (training\, latent planning & evaluation) (Ying Wang)\nCo
- urse site: https://elvcourse.org/content
+  geometry\, and latent planning\; Closed-loop test-time adaptation (AdaJEP
+ A)\nLab Guest: jepa-agent Hands-On (Ying Wang)\nCourse site: https://elvco
+ urse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week8@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270309T144500
 DTEND;TZID=America/New_York:20270309T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 8: Guest Lecture & Tutorial: EgoLearn — Egocentric Em
- bodied Learning
-DESCRIPTION:Guest Speaker: Yanlai Yang\nTopics: Streaming self-supervised l
- earning from naturalistic first-person video\; Temporal segmentation\, Mem
- ory Storyboard\, and human-to-embodied transfer\; Building research projec
- ts on the open-source EgoLearn library\nLab Guest Lab B: Hands-On EgoLearn
-  Tutorial (egocentric streaming SSL & evaluation) (Yanlai Yang)\nMilestone
- : Project Proposal due Week 8 (Fri Mar 12)\nCourse site: https://elvcourse
- .org/content
+SUMMARY:ELV 2027 Wk 8: EgoLearn: Egocentric Embodied Learning
+DESCRIPTION:Guest Speaker: Yanlai Yang\nTopics: Streaming SSL from first-pe
+ rson video\; Temporal segmentation\, Memory Storyboard\, and transfer\nLab
+  Guest: EgoLearn Hands-On (Yanlai Yang)\nMilestone: Project proposal due M
+ ar 12\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week9@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:ELV 2027 (Week 9): Spring Break — No Class
-DESCRIPTION:No class. Bi-weekly project mentor check-ins begin after break.
+SUMMARY:ELV 2027 (Week 9): Spring Break (No Class)
+DESCRIPTION:Spring Break (No Class)
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week10@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270323T144500
 DTEND;TZID=America/New_York:20270323T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 10: [Quick Exam 3] VLAs & Agentic Robotics
-DESCRIPTION:Quick Exam 3: 2:45–3:05pm (20 min) — Covers Weeks 6–8 lec
- tures & readings\nPacing: 20m Exam 3 + 90m Lecture + 10m Break + 60m Lab 6
- \nTopics: Vision-Language-Action models: RT-2\, OpenVLA\, flow-matching VL
- As (π0\, π0.5\, GR00T N1\, Gemini Robotics)\; Agentic robotics & VLM pla
- nners: SayCan\, Code-as-Policies\, cognitive architectures (CoALA)\, spati
- al memory bottlenecks (VSI-Bench)\; Head-to-head contrast: Train-then-Free
- ze VLAs & Always-Accumulating Agents vs. Always-Learning JEPA World Models
- \nLab 6: VLA Fine-Tuning & Closed-Loop Evaluation in Simulation (Jack Lu)\
- nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 10: [Quick Exam 3] VLAs and Agentic Robotics
+DESCRIPTION:Quick Exam 3: 2:45-3:05pm (Weeks 6-8)\nTopics: VLAs: OpenVLA\, 
+ flow-matching policies (π0\, π0.5)\, GR00T\, Gemini Robotics\; Agentic r
+ obotics: Code-as-Policies\, CoALA\, VLM spatial reasoning (VSI-Bench)\; Co
+ mparison with always-learning JEPA world models\nLab 6: VLA Fine-Tuning an
+ d Evaluation (Jack Lu)\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week11@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270330T144500
 DTEND;TZID=America/New_York:20270330T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 11: Always-Learning Embodied Architectures: Adaptation\
- , Exploration & Self-Modeling
-DESCRIPTION:Pacing: 85m Lecture + 15m Break + 80m Seminar 1\nTopics: Full c
- losed-loop architecture: Perceive → JEPA Latent World Model → Plan + E
- xplore → Self & Context Model\; Continuous deployment-time weight adapta
- tion without episode resets\; planner–policy–WM three-way coupling\; A
- ctive & creative exploration: intrinsic motivation\, learning progress\, a
- nd Creator–Appraiser co-adaptation\; Self & Context Models: sensorimotor
-  self-vs-other discrimination and contextual episodic memory (Contextual J
- EPA)\nSeminar 1: JEPA World Models & Egocentric Learning (80 min (4 teams 
- × 20 min))\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 11: Always-Learning Embodied Architectures
+DESCRIPTION:Topics: Closed-loop co-adaptation without episode resets\; Acti
+ ve and creative exploration (Creator-Appraiser)\; Self-vs-other modeling a
+ nd contextual episodic memory\nSeminar 1: JEPA World Models and Egocentric
+  Learning (4 teams)\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week12@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270406T144500
 DTEND;TZID=America/New_York:20270406T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 12: Agentic Robotics Lab & Student Seminar 2
-DESCRIPTION:Pacing: 70m Lab 7 + 15m Break + 80m Seminar 2\nTopics: First ha
- lf: Hands-on Agentic Robotics lab (VLM planner + skill library + spatial m
- emory)\; Second half: Student Seminar 2 on VLAs and Agentic Robotics\nLab 
- 7: Agentic Robotics: VLM Planner + Skill Library + Spatial Memory (Anjali 
- Gupta)\nSeminar 2: VLAs & Agentic Robotics (80 min (4 teams × 20 min))\nC
- ourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 12: Agentic Robotics Lab and Seminar 2
+DESCRIPTION:Lab 7: Agentic Robotics: VLM Planner\, Skills\, and Memory (Anj
+ ali Gupta)\nSeminar 2: VLAs and Agentic Robotics (4 teams)\nCourse site: h
+ ttps://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week13@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270413T144500
 DTEND;TZID=America/New_York:20270413T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 13: Continual Learning\, Plasticity & Long-Horizon Memo
- ry
-DESCRIPTION:Pacing: 85m Lecture + 15m Break + 80m Seminar 3\nTopics: Catast
- rophic forgetting\, loss of plasticity\, replay\, and test-time training\;
-  Episodic\, semantic\, and associative memory for long-horizon embodied ag
- ents\; Developmental and streaming continual learning from continuous sens
- ory streams\nSeminar 3: Adaptation\, Exploration & Planning (80 min (4 tea
- ms × 20 min))\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 13: Continual Learning\, Plasticity\, and Memory
+DESCRIPTION:Topics: Catastrophic forgetting\, loss of plasticity\, and repl
+ ay\; Episodic\, semantic\, and associative memory\; Developmental and stre
+ aming continual learning\nSeminar 3: Adaptation\, Exploration\, and Planni
+ ng (4 teams)\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week14@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270420T144500
 DTEND;TZID=America/New_York:20270420T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 14: [Quick Exam 4] Memory / Adaptation Clinic & Student
-  Seminar 4
-DESCRIPTION:Quick Exam 4: 2:45–3:05pm (20 min) — Covers Weeks 10–13 l
- ectures & readings\nPacing: 20m Exam 4 + 60m Lab 8 + 15m Break + 80m Semin
- ar 4\nTopics: 2:45–3:05pm: In-Class Quick Exam 4\; First half: Memory / 
- test-time adaptation & final-project evaluation clinic\; Second half: Stud
- ent Seminar 4 on continual learning\, memory\, and embodied architectures\
- nLab 8: Memory / Test-Time Adaptation & Project Evaluation Clinic (Jack Lu
- )\nSeminar 4: Continual Learning\, Memory & Embodied Architectures (80 min
-  (4 teams × 20 min))\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 14: [Quick Exam 4] Memory Clinic and Seminar 4
+DESCRIPTION:Quick Exam 4: 2:45-3:05pm (Weeks 10-13)\nLab 8: Memory\, Test-T
+ ime Adaptation\, and Project Clinic (Jack Lu)\nSeminar 4: Continual Learni
+ ng\, Memory\, and Embodied Architectures (4 teams)\nCourse site: https://e
+ lvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week15@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270427T144500
 DTEND;TZID=America/New_York:20270427T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 15: Final Project Presentations I (Teams 1–8)
-DESCRIPTION:Pacing: 160m (8 teams × 20m) + 15m Break\nTopics: 8 teams × 2
- 0 min (15 min talk + 5 min Q&A)\nCourse site: https://elvcourse.org/conten
- t
+SUMMARY:ELV 2027 Wk 15: Final Project Presentations I (Teams 1-8)
+DESCRIPTION:Course site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week16@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;TZID=America/New_York:20270504T144500
 DTEND;TZID=America/New_York:20270504T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 16: Final Project Presentations II (Teams 9–16)
-DESCRIPTION:Pacing: 160m (8 teams × 20m) + 15m Break\nTopics: 8 teams × 2
- 0 min (15 min talk + 5 min Q&A)\nMilestone: Final Project Report due Week 
- 16 (Fri May 7)\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 16: Final Project Presentations II (Teams 9-16)
+DESCRIPTION:Milestone: Final report due May 7\nCourse site: https://elvcour
+ se.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-intake@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ELV 2027 Due: Week 1 Intake & Background Survey
@@ -260,7 +215,7 @@ DESCRIPTION:Complete the Week 1 intake survey on Brightspace.
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-teams@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:ELV 2027 Due: Team Formation & Seminar Track Sign-Up
@@ -269,7 +224,7 @@ DESCRIPTION:Submit your 3-student unified team (Seminar + Project) and rank
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-proposal@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:ELV 2027 Due: Project Proposal (2 pages)
@@ -278,7 +233,7 @@ DESCRIPTION:Submit 2-page project proposal and book mandatory instructor/TA
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-report@elvcourse.org
-DTSTAMP:20261221T021934Z
+DTSTAMP:20261221T022342Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:ELV 2027 Due: Final Project Report & Code Link

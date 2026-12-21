@@ -1,34 +1,15 @@
 .staffer {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   margin: $sp-4 0;
-  padding: $sp-4;
-  border: 1px solid $border-color;
-  border-radius: $border-radius;
 
   .staffer-image {
     border-radius: 50%;
-    width: 96px;
-    height: 96px;
+    width: 88px;
+    height: 88px;
     object-fit: cover;
     margin-right: $sp-4;
     flex-shrink: 0;
-  }
-
-  .staffer-avatar {
-    border-radius: 50%;
-    width: 96px;
-    height: 96px;
-    margin-right: $sp-4;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: $grey-lt-200;
-    color: $grey-dk-100;
-    font-weight: 600;
-    font-size: 1.5rem;
-    user-select: none;
   }
 
   .staffer-body {
@@ -41,36 +22,41 @@
     margin: $sp-1 0 !important;
   }
 
-  .staffer-badge {
-    @extend .label, .text-grey-dk-100, .bg-grey-lt-200;
-    margin-left: $sp-2;
-    user-select: none;
-  }
-
   .staffer-meta {
     @extend .text-grey-dk-000;
   }
+}
 
-  .staffer-booking {
-    margin-top: $sp-2 !important;
-    margin-bottom: $sp-2 !important;
+.schedule-row {
+  display: flex;
+  gap: $sp-4;
+  padding: $sp-3 0;
+  border-bottom: 1px solid $border-color;
+
+  @media (max-width: 600px) {
+    flex-direction: column;
+    gap: $sp-1;
   }
 }
 
-.schedule-card {
-  margin-bottom: $sp-4;
-  padding-bottom: $sp-3;
-  border-bottom: 1px solid $border-color;
-}
-
-.schedule-meta {
-  margin-bottom: $sp-2;
-}
-
-.milestone-callout {
-  margin-top: $sp-2;
-  padding: $sp-2 $sp-3;
-  background-color: $grey-lt-000;
-  border-left: 3px solid $purple-100;
+.schedule-week {
+  width: 120px;
+  flex-shrink: 0;
   font-size: 0.92rem;
+}
+
+.schedule-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.schedule-topics {
+  margin: $sp-1 0 $sp-1 0 !important;
+  font-size: 0.92rem;
+}
+
+.schedule-milestone {
+  margin-top: $sp-1;
+  font-size: 0.88rem;
+  color: $purple-100;
 }

@@ -4,7 +4,8 @@ layout: page
 nav_order: 6
 ---
 
-# Course Staff & Office Hours
+# Staff
+{:.no_toc}
 
 ## Instructor
 

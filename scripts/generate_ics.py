@@ -90,7 +90,7 @@ def build_ics() -> str:
         if item.get("type") == "holiday":
             next_day = (d + dt.timedelta(days=1)).strftime("%Y%m%d")
             summary = f"ELV 2027 (Week {week}): {item['title']}"
-            desc = " ".join(item.get("lecture_topics", []))
+            desc = item.get("title", "")
             lines.extend(
                 [
                     "BEGIN:VEVENT",
@@ -110,19 +110,17 @@ def build_ics() -> str:
         desc_parts = []
         if item.get("exam"):
             ex = item["exam"]
-            desc_parts.append(f"Quick Exam {ex['number']}: {ex['time']} — Covers {ex['covers']}")
-        if item.get("time_budget"):
-            desc_parts.append(f"Pacing: {item['time_budget']}")
+            desc_parts.append(f"Quick Exam {ex['number']}: 2:45-3:05pm ({ex['covers']})")
         if item.get("speaker"):
             desc_parts.append(f"Guest Speaker: {item['speaker']}")
-        if item.get("lecture_topics"):
-            desc_parts.append("Topics: " + "; ".join(item["lecture_topics"]))
+        if item.get("topics"):
+            desc_parts.append("Topics: " + "; ".join(item["topics"]))
         if item.get("tutorial"):
             t = item["tutorial"]
             desc_parts.append(f"Lab {t['number']}: {t['title']} ({t['lead']})")
         if item.get("seminar"):
             s = item["seminar"]
-            desc_parts.append(f"Seminar {s['number']}: {s['theme']} ({s['duration']})")
+            desc_parts.append(f"Seminar {s['number']}: {s['theme']} (4 teams)")
         if item.get("milestone"):
             desc_parts.append(f"Milestone: {item['milestone']}")
         desc_parts.append("Course site: https://elvcourse.org/content")
