@@ -25,7 +25,7 @@
       url: "https://www.youtube.com/watch?v=2KMAAmkz9go"
 
 - id: generative
-  title: "Module 1: Generative & Structured Models"
+  title: "Module 1: Deep Learning Foundations for Embodied AI"
   weeks: "Week 2"
   core:
     - authors: "LeCun et al."
@@ -45,14 +45,6 @@
       title: "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion"
       url: "https://arxiv.org/abs/2303.04137"
   additional:
-    - authors: "Kingma & Dhariwal"
-      year: 2018
-      title: "Glow: Generative Flow with Invertible 1x1 Convolutions"
-      url: "https://arxiv.org/abs/1807.03039"
-    - authors: "Carion et al."
-      year: 2020
-      title: "End-to-End Object Detection with Transformers (DETR)"
-      url: "https://arxiv.org/abs/2005.12872"
     - authors: "Rombach et al."
       year: 2022
       title: "High-Resolution Image Synthesis with Latent Diffusion Models"
@@ -105,13 +97,13 @@
       url: "https://arxiv.org/abs/2401.10891"
 
 - id: ssl-jepa
-  title: "Module 3: Self-Supervised Visual & Video Representation Learning"
+  title: "Module 3: Self-Supervised Learning and JEPA Foundations"
   weeks: "Week 4"
   core:
-    - authors: "Van den Oord et al."
-      year: 2018
-      title: "Representation Learning with Contrastive Predictive Coding"
-      url: "https://arxiv.org/abs/1807.03748"
+    - authors: "Bardes, Ponce & LeCun"
+      year: 2021
+      title: "VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning"
+      url: "https://arxiv.org/abs/2105.04906"
     - authors: "He et al."
       year: 2021
       title: "Masked Autoencoders Are Scalable Vision Learners (MAE)"
@@ -124,6 +116,10 @@
       year: 2023
       title: "DINOv2: Learning Robust Visual Features without Supervision"
       url: "https://arxiv.org/abs/2304.07193"
+    - authors: "Balestriero & LeCun"
+      year: 2025
+      title: "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics (SIGReg)"
+      url: "https://arxiv.org/abs/2511.08544"
   additional:
     - authors: "Chen et al."
       year: 2020
@@ -147,13 +143,9 @@
       url: "https://arxiv.org/abs/2411.05927"
 
 - id: jepa-wm
-  title: "Module 4: JEPA & Embodied World Models + Latent Planning"
-  weeks: "Weeks 6–7"
+  title: "Module 4: JEPA and Latent World Models"
+  weeks: "Weeks 6-7"
   core:
-    - authors: "Ha & Schmidhuber"
-      year: 2018
-      title: "World Models"
-      url: "https://arxiv.org/abs/1803.10122"
     - authors: "Hafner et al."
       year: 2023
       title: "Mastering Diverse Domains through World Models (DreamerV3)"
@@ -166,39 +158,43 @@
       year: 2025
       title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
       url: "https://arxiv.org/abs/2506.09985"
+    - authors: "Zhang et al."
+      year: 2026
+      title: "Hierarchical Planning with Latent World Models"
+      url: "https://arxiv.org/abs/2604.03208"
     - authors: "Wang, Bounou, LeCun & Ren"
       year: 2026
       title: "AdaJEPA: An Adaptive Latent World Model"
       url: "https://arxiv.org/abs/2606.32026"
+    - authors: "Zhang, Terver, Rabbat, LeCun & Balestriero"
+      year: 2026
+      title: "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning"
+      url: "https://arxiv.org/abs/2610.06805"
     - authors: "Ren, Wang, Hoang, Kuang & LeCun"
       year: 2026
-      title: "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps"
+      title: "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps (SVReg)"
       url: "https://arxiv.org/abs/2611.35007"
   additional:
+    - authors: "Ha & Schmidhuber"
+      year: 2018
+      title: "World Models"
+      url: "https://arxiv.org/abs/1803.10122"
     - authors: "Hansen et al."
       year: 2023
       title: "TD-MPC2: Scalable, Robust World Models for Continuous Control"
       url: "https://arxiv.org/abs/2310.16828"
-    - authors: "Bruce et al."
-      year: 2024
-      title: "Genie: Generative Interactive Environments"
-      url: "https://arxiv.org/abs/2402.15391"
-    - authors: "Alonso et al."
-      year: 2024
-      title: "Diffusion for World Modeling: Visual Details Matter in Atari (DIAMOND)"
-      url: "https://arxiv.org/abs/2405.12399"
     - authors: "Cui et al."
       year: 2024
       title: "DynaMo: In-Domain Dynamics Pretraining for Visuo-Motor Control"
       url: "https://arxiv.org/abs/2409.12192"
+    - authors: "Bruce et al."
+      year: 2024
+      title: "Genie: Generative Interactive Environments"
+      url: "https://arxiv.org/abs/2402.15391"
     - authors: "NVIDIA et al."
       year: 2025
       title: "Cosmos World Foundation Model Platform for Physical AI"
       url: "https://arxiv.org/abs/2501.03575"
-    - authors: "Wu et al."
-      year: 2022
-      title: "DayDreamer: World Models for Physical Robot Learning"
-      url: "https://arxiv.org/abs/2206.14176"
 
 - id: egocentric
   title: "Module 5: Egocentric Embodied Learning from Human Video"

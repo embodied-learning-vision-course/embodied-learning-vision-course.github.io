@@ -24,7 +24,7 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:elv2027-week1@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270119T144500
 DTEND;TZID=America/New_York:20270119T174500
 LOCATION:TBD
@@ -36,20 +36,20 @@ DESCRIPTION:Topics: Introduction to embodied learning and vision\; Embodied
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week2@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270126T144500
 DTEND;TZID=America/New_York:20270126T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 2: Deep Learning for Structured Outputs and Generative 
- Models
-DESCRIPTION:Topics: Structured outputs\, graphical models\, and energy-base
- d models\; Autoregressive models and normalizing flows\; Flow matching and
-  diffusion models\nLab 2: Embodied Simulators (Jack Lu)\nCourse site: http
- s://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 2: Deep Learning Foundations for Embodied AI
+DESCRIPTION:Topics: Energy-based models\, structured inference\, and max-ma
+ rgin planning\; Sequence models\, transformers\, tokenization\, and rollou
+ t exposure bias\; Multimodal generative models: VAEs\, diffusion\, and flo
+ w matching\nLab 2: Embodied Simulators (Jack Lu)\nCourse site: https://elv
+ course.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week3@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270202T144500
 DTEND;TZID=America/New_York:20270202T174500
 LOCATION:TBD
@@ -64,20 +64,19 @@ DESCRIPTION:Quick Exam 1: 2:45-3:05pm (Weeks 1-2)\nTopics: 3D networks: BEV
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week4@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270209T144500
 DTEND;TZID=America/New_York:20270209T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 4: Self-Supervised Representation Learning and Object D
- iscovery
-DESCRIPTION:Topics: DAE\, MAE\, energy-based learning\, and DINO\; JEPA\, d
- ense motion (PooDLe\, Midway)\, and temporal SSL\; Object discovery: MaskC
- ut\, Slot Attention\, and complex-valued autoencoders\nLab 4: Video Learni
- ng and SSL (Jack Lu)\nCourse site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 4: Self-Supervised Learning and JEPA Foundations
+DESCRIPTION:Topics: DAE\, MAE\, DINO\, and brief object discovery\; Collaps
+ e prevention and regularizers: VICReg\, SIGReg (LeJEPA)\, and SVReg\; I-JE
+ PA\, V-JEPA\, dense motion (PooDLe\, Midway)\, and temporal SSL\nLab 4: Vi
+ deo Learning and SSL (Jack Lu)\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week5@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:ELV 2027 (Week 5): Legislative Monday (No Class)
@@ -85,22 +84,21 @@ DESCRIPTION:Legislative Monday (No Class)
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week6@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270223T144500
 DTEND;TZID=America/New_York:20270223T174500
 LOCATION:TBD
-SUMMARY:ELV 2027 Wk 6: [Quick Exam 2] World Models: Video\, 3D\, and JEPA L
- atent World Models
-DESCRIPTION:Quick Exam 2: 2:45-3:05pm (Weeks 3-4)\nTopics: MPC basics\; tra
- jectory and occupancy volume prediction\; Video and 3D world models (GAIA-
- 1\, Genie\, DreamZero\, Copilot4D)\; Latent world models and JEPA planning
-  (Dreamer\, TD-MPC\, DINO-WM\, V-JEPA 2\, AdaJEPA)\nLab 5: Seeing to World
-  Modeling (Anjali Gupta)\nMilestone: Team and seminar sign-up due\nCourse 
- site: https://elvcourse.org/content
+SUMMARY:ELV 2027 Wk 6: [Quick Exam 2] JEPA and Latent World Models
+DESCRIPTION:Quick Exam 2: 2:45-3:05pm (Weeks 3-4)\nTopics: MPC basics\, Dre
+ amer/TD-MPC\, and brief contrast with pixel/video world models\; DINO-WM\,
+  V-JEPA 2\, latent MPC/CEM\, and straightening / SVReg latent maps\; Hiera
+ rchical JEPA world models and multi-timescale subgoal planning (H-JEPA\, H
+ WM)\nLab 5: Seeing to World Modeling (Anjali Gupta)\nMilestone: Team and s
+ eminar sign-up due\nCourse site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week7@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270302T144500
 DTEND;TZID=America/New_York:20270302T174500
 LOCATION:TBD
@@ -112,7 +110,7 @@ DESCRIPTION:Guest Speaker: Ying Wang\nTopics: Latent world model architectu
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week8@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270309T144500
 DTEND;TZID=America/New_York:20270309T174500
 LOCATION:TBD
@@ -125,7 +123,7 @@ DESCRIPTION:Guest Speaker: Yanlai Yang\nTopics: Streaming self-supervised l
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week9@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:ELV 2027 (Week 9): Spring Break (No Class)
@@ -133,7 +131,7 @@ DESCRIPTION:Spring Break (No Class)
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week10@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270323T144500
 DTEND;TZID=America/New_York:20270323T174500
 LOCATION:TBD
@@ -146,7 +144,7 @@ DESCRIPTION:Quick Exam 3: 2:45-3:05pm (Weeks 6-8)\nTopics: VLAs: OpenVLA\,
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week11@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270330T144500
 DTEND;TZID=America/New_York:20270330T174500
 LOCATION:TBD
@@ -159,7 +157,7 @@ DESCRIPTION:Topics: Imitation learning\, diffusion policies\, and learnable
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week12@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270406T144500
 DTEND;TZID=America/New_York:20270406T174500
 LOCATION:TBD
@@ -170,7 +168,7 @@ DESCRIPTION:Lab 7: Agentic Robotics (VLM Planner\, Skills\, and Memory) (An
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week13@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270413T144500
 DTEND;TZID=America/New_York:20270413T174500
 LOCATION:TBD
@@ -184,7 +182,7 @@ DESCRIPTION:Topics: Parameter regularization (EWC\, VCL)\, replay\, distill
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week14@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270420T144500
 DTEND;TZID=America/New_York:20270420T174500
 LOCATION:TBD
@@ -196,7 +194,7 @@ DESCRIPTION:Quick Exam 4: 2:45-3:05pm (Weeks 10-13)\nLab 8: Memory\, Test-T
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week15@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270427T144500
 DTEND;TZID=America/New_York:20270427T174500
 LOCATION:TBD
@@ -205,7 +203,7 @@ DESCRIPTION:Course site: https://elvcourse.org/content
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-week16@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;TZID=America/New_York:20270504T144500
 DTEND;TZID=America/New_York:20270504T174500
 LOCATION:TBD
@@ -215,7 +213,7 @@ DESCRIPTION:Milestone: Final report due May 7\nCourse site: https://elvcour
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-intake@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ELV 2027 Due: Week 1 Intake & Background Survey
@@ -223,7 +221,7 @@ DESCRIPTION:Complete the Week 1 intake survey on Brightspace.
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-teams@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:ELV 2027 Due: Team Formation & Seminar Track Sign-Up
@@ -232,7 +230,7 @@ DESCRIPTION:Submit your 3-student unified team (Seminar + Project) and rank
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-proposal@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:ELV 2027 Due: Project Proposal (2 pages)
@@ -241,7 +239,7 @@ DESCRIPTION:Submit 2-page project proposal and book mandatory instructor/TA
 END:VEVENT
 BEGIN:VEVENT
 UID:elv2027-deadline-report@elvcourse.org
-DTSTAMP:20261221T072828Z
+DTSTAMP:20261221T155400Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:ELV 2027 Due: Final Project Report & Code Link

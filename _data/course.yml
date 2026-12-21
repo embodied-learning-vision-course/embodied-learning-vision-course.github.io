@@ -40,7 +40,7 @@ exams:
   - number: 1
     week: "Week 3"
     date: "Feb 2"
-    covers: "Weeks 1-2 (embodied architectures, generative and structured models)"
+    covers: "Weeks 1-2 (embodied architectures, EBMs, sequence rollouts, and multimodal generative models)"
   - number: 2
     week: "Week 6"
     date: "Feb 23"

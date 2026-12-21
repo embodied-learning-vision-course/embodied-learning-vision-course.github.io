@@ -15,11 +15,11 @@
   date: "Jan 26"
   iso_date: "2027-01-26"
   type: lecture
-  title: "Deep Learning for Structured Outputs and Generative Models"
+  title: "Deep Learning Foundations for Embodied AI"
   topics:
-    - "Structured outputs, graphical models, and energy-based models"
-    - "Autoregressive models and normalizing flows"
-    - "Flow matching and diffusion models"
+    - "Energy-based models, structured inference, and max-margin planning"
+    - "Sequence models, transformers, tokenization, and rollout exposure bias"
+    - "Multimodal generative models: VAEs, diffusion, and flow matching"
   tutorial:
     number: 2
     title: "Embodied Simulators"
@@ -46,11 +46,11 @@
   date: "Feb 9"
   iso_date: "2027-02-09"
   type: lecture
-  title: "Self-Supervised Representation Learning and Object Discovery"
+  title: "Self-Supervised Learning and JEPA Foundations"
   topics:
-    - "DAE, MAE, energy-based learning, and DINO"
-    - "JEPA, dense motion (PooDLe, Midway), and temporal SSL"
-    - "Object discovery: MaskCut, Slot Attention, and complex-valued autoencoders"
+    - "DAE, MAE, DINO, and brief object discovery"
+    - "Collapse prevention and regularizers: VICReg, SIGReg (LeJEPA), and SVReg"
+    - "I-JEPA, V-JEPA, dense motion (PooDLe, Midway), and temporal SSL"
   tutorial:
     number: 4
     title: "Video Learning and SSL"
@@ -66,14 +66,14 @@
   date: "Feb 23"
   iso_date: "2027-02-23"
   type: lecture
-  title: "World Models: Video, 3D, and JEPA Latent World Models"
+  title: "JEPA and Latent World Models"
   exam:
     number: 2
     covers: "Weeks 3-4"
   topics:
-    - "MPC basics; trajectory and occupancy volume prediction"
-    - "Video and 3D world models (GAIA-1, Genie, DreamZero, Copilot4D)"
-    - "Latent world models and JEPA planning (Dreamer, TD-MPC, DINO-WM, V-JEPA 2, AdaJEPA)"
+    - "MPC basics, Dreamer/TD-MPC, and brief contrast with pixel/video world models"
+    - "DINO-WM, V-JEPA 2, latent MPC/CEM, and straightening / SVReg latent maps"
+    - "Hierarchical JEPA world models and multi-timescale subgoal planning (H-JEPA, HWM)"
   tutorial:
     number: 5
     title: "Seeing to World Modeling"
