@@ -1,0 +1,217 @@
+- week: 1
+  date: "Jan 19"
+  iso_date: "2027-01-19"
+  type: lecture
+  title: "Introduction: Embodied AI & the Three Paradigms"
+  lecture_topics:
+    - "What makes embodied learning different from disembodied perception and language?"
+    - "Course roadmap & comparative axes: JEPA World Models vs. Vision-Language-Action (VLA) vs. Agentic Robotics"
+    - "Course logistics, unified 3-student teams, and open-source project ecosystem (jepa-agent, EgoLearn)"
+  tutorial:
+    number: 1
+    title: "NYU Torch / HPC Cluster, SLURM & Research/Eval Workflow"
+    lead: "Anjali Gupta"
+  milestone: "Week 1 Intake & Background Survey opens (due Jan 22)"
+
+- week: 2
+  date: "Jan 26"
+  iso_date: "2027-01-26"
+  type: lecture
+  title: "Foundations I: Generative & Structured Models for Embodied AI"
+  lecture_topics:
+    - "Structured outputs and energy-based models (EBMs)"
+    - "Autoregressive modeling, normalizing flows, and denoising diffusion"
+    - "Flow matching and multimodal continuous action distributions"
+  tutorial:
+    number: 2
+    title: "Embodied Simulators & Generative Action Policy (Diffusion / Flow Matching)"
+    lead: "Jack Lu"
+
+- week: 3
+  date: "Feb 2"
+  iso_date: "2027-02-02"
+  type: lecture
+  title: "Foundations II: 3D Vision, Geometry & Spatial Mapping"
+  lecture_topics:
+    - "3D network inductive biases: BEV, point clouds, equivariance, sensor fusion"
+    - "Physical grounding: depth, optical flow, pose, and self-supervised geometry"
+    - "3D foundation models and persistent spatial state (DUSt3R, CUT3R, VGGT)"
+  tutorial:
+    number: 3
+    title: "3D Foundation Models & Spatial Grounding in Simulation"
+    lead: "Anjali Gupta"
+
+- week: 4
+  date: "Feb 9"
+  iso_date: "2027-02-09"
+  type: lecture
+  title: "Foundations III: Self-Supervised Visual & Video Learning (SSL → JEPA)"
+  lecture_topics:
+    - "Contrastive learning, distillation (DINO / DINOv2), and masked autoencoders (MAE)"
+    - "Object discovery and scene-grounded video representations"
+    - "Joint-Embedding Predictive Architectures: I-JEPA → V-JEPA → V-JEPA 2"
+  tutorial:
+    number: 4
+    title: "Video SSL & Representation Probing (DINOv2 / V-JEPA Features)"
+    lead: "Jack Lu"
+
+- week: 5
+  date: "Feb 16"
+  iso_date: "2027-02-16"
+  type: holiday
+  title: "Legislative Monday — No Class"
+  lecture_topics:
+    - "NYU follows a Monday schedule; no Tuesday lecture or tutorial."
+
+- week: 6
+  date: "Feb 23"
+  iso_date: "2027-02-23"
+  type: lecture
+  title: "JEPA & Embodied World Models: Latent Prediction and Planning"
+  lecture_topics:
+    - "Pixel/video world models (Dreamer, DIAMOND, Cosmos, Genie) vs. latent JEPA world models (DINO-WM, V-JEPA 2)"
+    - "Action-conditioned latent dynamics, content-geometry tradeoffs, and latent maps"
+    - "Planning in representation space (MPC/CEM, energy landscapes, test-time adaptation via AdaJEPA)"
+    - "Embedded contrast: model-based latent planning vs. direct reactive policies"
+  tutorial:
+    number: 5
+    title: "Seeing → World Modeling: Minimal Latent World Model + CEM Planning"
+    lead: "Anjali Gupta"
+  milestone: "Team Formation (16 teams of 3) & Seminar Track Sign-Up due"
+
+- week: 7
+  date: "Mar 2"
+  iso_date: "2027-03-02"
+  type: guest
+  speaker: "Ying Wang"
+  title: "Guest Lecture & Tutorial: jepa-agent — Open-Source JEPA Embodied World Models"
+  lecture_topics:
+    - "Architecture, representation geometry, and latent planning in jepa-agent"
+    - "Closed-loop test-time adaptation and scaling across embodied tasks"
+    - "Building research projects and benchmarks on the open-source jepa-agent library"
+  tutorial:
+    number: "Guest Lab A"
+    title: "Hands-On jepa-agent Tutorial (training, latent planning & evaluation)"
+    lead: "Ying Wang (with TA support)"
+
+- week: 8
+  date: "Mar 9"
+  iso_date: "2027-03-09"
+  type: guest
+  speaker: "Yanlai Yang"
+  title: "Guest Lecture & Tutorial: EgoLearn — Egocentric Embodied Learning from Human Video"
+  lecture_topics:
+    - "Learning representations and skills from naturalistic first-person video streams"
+    - "Streaming SSL, temporal memory storyboards, and human-to-embodied transfer"
+    - "Building research projects on the open-source EgoLearn library"
+  tutorial:
+    number: "Guest Lab B"
+    title: "Hands-On EgoLearn Tutorial (egocentric data, streaming SSL & transfer)"
+    lead: "Yanlai Yang (with TA support)"
+  milestone: "Project Proposal due Fri Mar 12 + mandatory proposal office hours"
+
+- week: 9
+  date: "Mar 16"
+  iso_date: "2027-03-16"
+  type: holiday
+  title: "Spring Break — No Class"
+  lecture_topics:
+    - "No lecture or tutorial. Bi-weekly project mentor check-ins begin after break."
+
+- week: 10
+  date: "Mar 23"
+  iso_date: "2027-03-23"
+  type: lecture
+  title: "Vision-Language-Action (VLA) Models"
+  lecture_topics:
+    - "From RT-2 and OpenVLA to flow-matching VLAs (π0, π0.5, GR00T N1, Gemini Robotics)"
+    - "Action tokenization vs. continuous action chunks, co-training, and RL post-training"
+    - "Embedded contrast: VLAs vs. JEPA World Models (data efficiency, test-time compute, out-of-distribution generalization)"
+  tutorial:
+    number: 6
+    title: "VLA Fine-Tuning & Closed-Loop Evaluation in Simulation"
+    lead: "Jack Lu"
+
+- week: 11
+  date: "Mar 30"
+  iso_date: "2027-03-30"
+  type: lecture
+  title: "Agentic Robotics & Embodied VLM/LLM Agents"
+  lecture_topics:
+    - "Hierarchical reasoning, tool/skill invocation, Code-as-Policies, and cognitive architectures (CoALA)"
+    - "Spatial grounding and memory bottlenecks in multimodal LLMs (Thinking in Space / VSI-Bench)"
+    - "Embedded contrast: Agentic Robotics vs. VLAs vs. JEPA World Models (abstraction levels, failure modes, hybrid designs)"
+  seminar:
+    number: 1
+    theme: "JEPA World Models & Egocentric Learning"
+    teams_count: 4
+    duration: "80 min (4 teams × 20 min)"
+
+- week: 12
+  date: "Apr 6"
+  iso_date: "2027-04-06"
+  type: seminar
+  title: "Agentic Robotics Lab & Student Seminar 2"
+  lecture_topics:
+    - "First half: Hands-on Agentic Robotics lab (following Week 11 lecture)"
+    - "Second half: Student Seminar 2 on VLAs, imitation, and RL post-training"
+  tutorial:
+    number: 7
+    title: "Agentic Robotics: VLM Planner + Skill Library + Spatial Memory"
+    lead: "Anjali Gupta"
+  seminar:
+    number: 2
+    theme: "VLAs, Imitation Learning & RL Post-Training"
+    teams_count: 4
+    duration: "80 min (4 teams × 20 min)"
+
+- week: 13
+  date: "Apr 13"
+  iso_date: "2027-04-13"
+  type: lecture
+  title: "Continual Learning, Memory & Long-Horizon Embodiment"
+  lecture_topics:
+    - "Catastrophic forgetting, loss of plasticity, replay, and test-time adaptation"
+    - "Episodic, semantic, and spatial memory for long-horizon embodied agents"
+    - "Developmental and streaming learning from continuous sensory experience"
+  seminar:
+    number: 3
+    theme: "Agentic Robotics & Embodied Spatial Reasoning"
+    teams_count: 4
+    duration: "80 min (4 teams × 20 min)"
+
+- week: 14
+  date: "Apr 20"
+  iso_date: "2027-04-20"
+  type: seminar
+  title: "Memory / Adaptation Clinic & Student Seminar 4"
+  lecture_topics:
+    - "First half: Memory, test-time adaptation & final-project evaluation clinic"
+    - "Second half: Student Seminar 4 on continual learning, memory, and hybrid architectures"
+  tutorial:
+    number: 8
+    title: "Memory / Test-Time Adaptation & Project Evaluation Clinic"
+    lead: "Jack Lu"
+  seminar:
+    number: 4
+    theme: "Continual Learning, Memory & Hybrid Embodied Architectures"
+    teams_count: 4
+    duration: "80 min (4 teams × 20 min)"
+
+- week: 15
+  date: "Apr 27"
+  iso_date: "2027-04-27"
+  type: project
+  title: "Final Project Presentations I (Teams 1–8)"
+  lecture_topics:
+    - "8 teams × 20 min (15 min talk + 5 min Q&A)"
+  milestone: "Final Project Presentations (Session 1)"
+
+- week: 16
+  date: "May 4"
+  iso_date: "2027-05-04"
+  type: project
+  title: "Final Project Presentations II (Teams 9–16)"
+  lecture_topics:
+    - "8 teams × 20 min (15 min talk + 5 min Q&A)"
+  milestone: "Final Project Report due Fri May 7"

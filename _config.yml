@@ -1,16 +1,34 @@
-title: ELV 2026
-description: Course Website
+title: ELV 2027
+description: Embodied Learning and Vision (Spring 2027) — NYU CDS & Courant
 theme: just-the-docs                              # for local dev
-remote_theme: just-the-docs/just-the-docs@v0.11.1 # for GitHub Pages (unused; build uses Gemfile)
+remote_theme: just-the-docs/just-the-docs@v0.11.1 # fallback
 
-url: https://embodied-learning-vision-course.github.io
+url: https://elvcourse.org
 
 sass:
   quiet_deps: true
 
+include:
+  - _redirects
+
+exclude:
+  - wrangler.jsonc
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - scripts
+
 aux_links:
-  
-footer_content:
+  "Calendar (.ics)":
+    - "/assets/elv_2027.ics"
+  "Book Instructor OH":
+    - "https://calendar.app.google/YyGSWNpSUBMN4R9p6"
+
+aux_links_new_tab: true
+
+footer_content: "NYU DS-GA 3001.003 / CSCI-GA 3033.115 &middot; Spring 2027 &middot; Past terms: <a href='/2026'>2026</a>, <a href='/2025'>2025</a>"
+
 # Collections for website data
 collections:
   staffers:

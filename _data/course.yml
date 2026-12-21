@@ -1,0 +1,111 @@
+title: Embodied Learning and Vision
+short_title: ELV 2027
+term: Spring 2027
+codes: DS-GA 3001.003 / CSCI-GA 3033.115
+department: NYU Center for Data Science & Courant Institute of Mathematical Sciences
+url: https://elvcourse.org
+
+instructor:
+  name: Mengye Ren
+  title: Assistant Professor of Computer Science and Data Science
+  website: https://mengyeren.com
+  email: mengye@nyu.edu
+  office_hours: "Thursday 2:00pm – 3:00pm (60 5th Ave Room 508 or remote)"
+  booking_url: https://calendar.app.google/YyGSWNpSUBMN4R9p6
+
+logistics:
+  meeting_time: "Tuesday 2:45pm – 5:45pm (2 hr lecture + 1 hr hands-on tutorial or seminar)"
+  location: "TBD (NYU Washington Square)"
+  dates: "January 19 – May 4, 2027 (14 active sessions; no class Feb 16 Legislative Monday or Mar 16 Spring Break)"
+  enrollment: "~48 students (16 unified teams of 3 for both Topic Seminars and Final Projects)"
+  communication: "Campuswire for announcements and Q&A; Brightspace for NYU-private links and submissions."
+  calendar_ics: "/assets/elv_2027.ics"
+
+past_years:
+  - term: Spring 2026
+    url: /2026
+  - term: Spring 2025
+    url: /2025
+
+grading:
+  - component: In-Class Participation
+    weight: 10%
+    summary: Active participation in lecture Q&A, paper discussions, and student seminar critiques.
+  - component: Weekly Paper Reviews
+    weight: 15%
+    summary: Concise weekly critique and discussion question on one selected reading, submitted before Tuesday class.
+  - component: Topic Presentation (Seminar)
+    weight: 30%
+    summary: 20-minute team deep-dive (15 min talk + 5 min Q&A) synthesizing 2–3 recent papers aligned with the team's project track (Weeks 11–14, 4 teams/week).
+  - component: Research Project
+    weight: 45%
+    summary: Unified 3-student research project (Proposal 10%, Bi-weekly Mentor Meetings 10%, Final Presentation 10%, Final Report 15%).
+
+project_breakdown:
+  - item: Project Proposal
+    weight: 10%
+    due: "Week 8 (Fri Mar 12)"
+    details: 2-page proposal defining research question, baseline/library plan (e.g., jepa-agent, EgoLearn, VLA, or Agentic stack), compute budget, and evaluation metrics, plus mandatory instructor/TA office hours.
+  - item: Bi-Weekly Mentor Meetings
+    weight: 10%
+    due: "Weeks 9–14 (bi-weekly)"
+    details: Each team meets with its assigned TA mentor every two weeks with concrete experimental progress, ablations, and blockers.
+  - item: Final Project Presentation
+    weight: 10%
+    due: "Weeks 15–16 (Apr 27 & May 4)"
+    details: 20-minute team presentation (15 min talk + 5 min Q&A; 8 teams/week) showcasing methodology, quantitative comparisons, and rollout videos/demos.
+  - item: Final Project Report
+    weight: 15%
+    due: "Week 16 (Fri May 7)"
+    details: 6–8 page conference-style (NeurIPS/CVPR) technical report with reproducible code link and clear teammate contribution statement.
+
+milestones:
+  - week: "Week 1"
+    date: "Jan 19"
+    iso_date: "2027-01-19"
+    event: "First Day of Class & Intake Survey"
+    notes: "Complete Week 1 background & Torch access survey by Jan 22."
+  - week: "Week 6"
+    date: "Feb 23"
+    iso_date: "2027-02-23"
+    event: "Team Formation & Seminar Track Sign-Up"
+    notes: "Form 16 unified teams of 3 and rank seminar track preferences."
+  - week: "Week 8"
+    date: "Mar 12"
+    iso_date: "2027-03-12"
+    event: "Project Proposal Due"
+    notes: "Right after Ying's jepa-agent and Yanlai's EgoLearn sessions; book mandatory proposal OH."
+  - week: "Weeks 11–14"
+    date: "Mar 30 – Apr 20"
+    iso_date: "2027-03-30"
+    event: "Student Topic Seminars"
+    notes: "4 teams/week (20 min each), aligned with each team's paradigm track."
+  - week: "Weeks 15–16"
+    date: "Apr 27 & May 4"
+    iso_date: "2027-04-27"
+    event: "Final Project Presentations"
+    notes: "8 teams/week (15 min talk + 5 min Q&A)."
+  - week: "Week 16"
+    date: "May 7"
+    iso_date: "2027-05-07"
+    event: "Final Project Report Due"
+    notes: "Submit NeurIPS-format PDF + code repository link."
+
+forms:
+  note: "NYU-restricted Google Forms are linked on Brightspace and activated before each milestone."
+  items:
+    - name: "Week 1 Intake & Background Survey"
+      due: "Jan 22"
+      url: ""
+    - name: "Week 6 Team Formation & Seminar Track Sign-Up"
+      due: "Feb 23"
+      url: ""
+    - name: "Week 8 Project Proposal Submission"
+      due: "Mar 12"
+      url: ""
+    - name: "Topic Presentation Evaluation Form"
+      due: "Weeks 11–14"
+      url: ""
+    - name: "Final Project Evaluation & Peer Contribution Form"
+      due: "Weeks 15–16"
+      url: ""

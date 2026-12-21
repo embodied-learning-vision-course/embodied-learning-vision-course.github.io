@@ -1,9 +1,10 @@
 ---
 name: Ying Wang
-role: Section leader
-email: yw3076@nyu.edu
+role: Guest lecturer
+order: 1
+badge: "Week 7 · jepa-agent"
 website: https://yingwangg.github.io
 photo: ying_wang.jpg
 ---
 
-Office hour: Thursday 1:00pm--2:00pm (in-person at 60 5th Avenue Room 763 or remote by [appointment](https://calendar.app.google/TJWZLvAx7nB8UWgYA))
+Ph.D. student in the Agentic Learning AI Lab at NYU. Leading the Week 7 guest lecture and hands-on tutorial on **`jepa-agent`** (open-source JEPA embodied world models and adaptive latent planning).

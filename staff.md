@@ -1,13 +1,12 @@
 ---
 title: Staff
 layout: page
+nav_order: 6
 ---
 
-# Staff
+# Course Staff & Office Hours
 
-<!--
-Staff information is stored in the `_staffers` directory and rendered according to the layout file, `_layouts/staffer.html`.
--->
+Use the **Book Office Hours** button on any staff card below to reserve a 1-on-1 or team slot directly through Google Calendar.
 
 ## Instructor
 
@@ -16,21 +15,16 @@ Staff information is stored in the `_staffers` directory and rendered according 
 {{ staffer }}
 {% endfor %}
 
-{% assign teaching_assistants = site.staffers | where: 'role', 'Section leader' %}
-{% assign num_teaching_assistants = teaching_assistants | size %}
-{% if num_teaching_assistants != 0 %}
-
 ## Teaching Assistants
 
+{% assign teaching_assistants = site.staffers | where: 'role', 'Section leader' | sort: 'order' %}
 {% for staffer in teaching_assistants %}
 {{ staffer }}
 {% endfor %}
-{% endif %}
 
-{% assign graders = site.staffers | where: 'role', 'Grader' %}
-{% assign num_graders = graders | size %}
-{% if num_graders != 0 %}
-{% for staffer in graders %}
+## Guest Lecturers
+
+{% assign guests = site.staffers | where: 'role', 'Guest lecturer' | sort: 'order' %}
+{% for staffer in guests %}
 {{ staffer }}
 {% endfor %}
-{% endif %}

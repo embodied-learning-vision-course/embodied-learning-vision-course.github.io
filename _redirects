@@ -1,0 +1,3 @@
+# Forward course-public slide/lab PDFs to the GitHub Pages org repo
+# so archived 2025/2026 links and 2027 slide links resolve cleanly.
+/course-public/* https://embodied-learning-vision-course.github.io/course-public/:splat 302

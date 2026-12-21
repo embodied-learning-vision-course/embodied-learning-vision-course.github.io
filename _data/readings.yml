@@ -1,0 +1,345 @@
+- id: intro
+  title: "Module 0: Introduction & Embodied Intelligence"
+  weeks: "Week 1"
+  core:
+    - authors: "Turing"
+      year: 1950
+      title: "Computing Machinery and Intelligence"
+      url: "https://www.cs.ox.ac.uk/activities/ieg/e-library/sources/t_article.pdf"
+    - authors: "Pomerleau"
+      year: 1988
+      title: "ALVINN: An Autonomous Land Vehicle in a Neural Network"
+      url: "https://proceedings.neurips.cc/paper/1988/file/812b4ba287f5ee0bc9d43bbf5bbe87fb-Paper.pdf"
+    - authors: "Smith & Gasser"
+      year: 2005
+      title: "The Development of Embodied Cognition: Six Lessons from Babies"
+      url: "https://cogdev.sitehost.iu.edu/labwork/6_lessons.pdf"
+    - authors: "LeCun"
+      year: 2022
+      title: "A Path Towards Autonomous Machine Intelligence"
+      url: "https://openreview.net/pdf?id=BZ5a1r-kVsf"
+  additional:
+    - authors: "History Channel (Video)"
+      year: 1998
+      title: "Driverless Car Technology Overview at Carnegie Mellon University"
+      url: "https://www.youtube.com/watch?v=2KMAAmkz9go"
+
+- id: generative
+  title: "Module 1: Generative & Structured Models for Embodied AI"
+  weeks: "Week 2"
+  core:
+    - authors: "LeCun et al."
+      year: 2006
+      title: "A Tutorial on Energy-Based Learning"
+      url: "https://www.cs.toronto.edu/~vnair/ciar/lecun1.pdf"
+    - authors: "Ho et al."
+      year: 2020
+      title: "Denoising Diffusion Probabilistic Models"
+      url: "https://arxiv.org/abs/2006.11239"
+    - authors: "Lipman et al."
+      year: 2022
+      title: "Flow Matching for Generative Modeling"
+      url: "https://arxiv.org/abs/2210.02747"
+    - authors: "Chi et al."
+      year: 2023
+      title: "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion"
+      url: "https://arxiv.org/abs/2303.04137"
+  additional:
+    - authors: "Kingma & Dhariwal"
+      year: 2018
+      title: "Glow: Generative Flow with Invertible 1x1 Convolutions"
+      url: "https://arxiv.org/abs/1807.03039"
+    - authors: "Carion et al."
+      year: 2020
+      title: "End-to-End Object Detection with Transformers (DETR)"
+      url: "https://arxiv.org/abs/2005.12872"
+    - authors: "Rombach et al."
+      year: 2022
+      title: "High-Resolution Image Synthesis with Latent Diffusion Models"
+      url: "https://arxiv.org/abs/2112.10752"
+    - authors: "Kirillov et al."
+      year: 2023
+      title: "Segment Anything"
+      url: "https://arxiv.org/abs/2304.02643"
+
+- id: 3d-vision
+  title: "Module 2: 3D Vision, Geometry & Spatial Mapping"
+  weeks: "Week 3"
+  core:
+    - authors: "Qi et al."
+      year: 2016
+      title: "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation"
+      url: "https://arxiv.org/abs/1612.00593"
+    - authors: "Gupta et al."
+      year: 2017
+      title: "Cognitive Mapping and Planning for Visual Navigation"
+      url: "https://arxiv.org/abs/1702.03920"
+    - authors: "Wang et al."
+      year: 2023
+      title: "DUSt3R: Geometric 3D Vision Made Easy"
+      url: "https://arxiv.org/abs/2312.14132"
+    - authors: "Wang et al."
+      year: 2025
+      title: "Continuous 3D Perception Model with Persistent State (CUT3R)"
+      url: "https://arxiv.org/abs/2501.12387"
+    - authors: "Wang et al."
+      year: 2025
+      title: "VGGT: Visual Geometry Grounded Transformer"
+      url: "https://arxiv.org/abs/2503.11651"
+  additional:
+    - authors: "Godard et al."
+      year: 2016
+      title: "Unsupervised Monocular Depth Estimation with Left-Right Consistency"
+      url: "https://arxiv.org/abs/1609.03677"
+    - authors: "Chaplot et al."
+      year: 2020
+      title: "Neural Topological SLAM for Visual Navigation"
+      url: "https://arxiv.org/abs/2005.12256"
+    - authors: "Sun et al."
+      year: 2023
+      title: "Dynamo-Depth: Fixing Unsupervised Depth Estimation for Dynamical Scenes"
+      url: "https://arxiv.org/abs/2310.18887"
+    - authors: "Yang et al."
+      year: 2024
+      title: "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data"
+      url: "https://arxiv.org/abs/2401.10891"
+
+- id: ssl-jepa
+  title: "Module 3: Self-Supervised Visual & Video Representation Learning"
+  weeks: "Week 4"
+  core:
+    - authors: "Van den Oord et al."
+      year: 2018
+      title: "Representation Learning with Contrastive Predictive Coding"
+      url: "https://arxiv.org/abs/1807.03748"
+    - authors: "He et al."
+      year: 2021
+      title: "Masked Autoencoders Are Scalable Vision Learners (MAE)"
+      url: "https://arxiv.org/abs/2111.06377"
+    - authors: "Assran et al."
+      year: 2023
+      title: "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (I-JEPA)"
+      url: "https://arxiv.org/abs/2301.08243"
+    - authors: "Oquab et al."
+      year: 2023
+      title: "DINOv2: Learning Robust Visual Features without Supervision"
+      url: "https://arxiv.org/abs/2304.07193"
+  additional:
+    - authors: "Chen et al."
+      year: 2020
+      title: "A Simple Framework for Contrastive Learning of Visual Representations (SimCLR)"
+      url: "https://arxiv.org/abs/2002.05709"
+    - authors: "Grill et al."
+      year: 2020
+      title: "Bootstrap Your Own Latent (BYOL)"
+      url: "https://arxiv.org/abs/2006.07733"
+    - authors: "Venkataramanan et al."
+      year: 2023
+      title: "Is ImageNet Worth 1 Video? Learning Strong Image Encoders from 1 Long Unlabelled Video"
+      url: "https://arxiv.org/abs/2310.08584"
+    - authors: "Wang et al."
+      year: 2024
+      title: "PooDLe: Pooled and Dense Self-Supervised Learning from Naturalistic Videos"
+      url: "https://arxiv.org/abs/2408.11208"
+    - authors: "van Steenkiste et al."
+      year: 2024
+      title: "Moving Off-the-Grid: Scene-Grounded Video Representations"
+      url: "https://arxiv.org/abs/2411.05927"
+
+- id: jepa-wm
+  title: "Module 4: JEPA & Embodied World Models + Latent Planning"
+  weeks: "Weeks 6–7"
+  core:
+    - authors: "Ha & Schmidhuber"
+      year: 2018
+      title: "World Models"
+      url: "https://arxiv.org/abs/1803.10122"
+    - authors: "Hafner et al."
+      year: 2023
+      title: "Mastering Diverse Domains through World Models (DreamerV3)"
+      url: "https://arxiv.org/abs/2301.04104"
+    - authors: "Zhou et al."
+      year: 2024
+      title: "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning"
+      url: "https://arxiv.org/abs/2411.04983"
+    - authors: "Assran et al."
+      year: 2025
+      title: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+      url: "https://arxiv.org/abs/2506.09985"
+    - authors: "Wang, Bounou, LeCun & Ren"
+      year: 2026
+      title: "AdaJEPA: An Adaptive Latent World Model"
+      url: "https://arxiv.org/abs/2606.32026"
+    - authors: "Ren, Wang, Hoang, Kuang & LeCun"
+      year: 2026
+      title: "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps"
+      url: "https://arxiv.org/abs/2611.35007"
+  additional:
+    - authors: "Hansen et al."
+      year: 2023
+      title: "TD-MPC2: Scalable, Robust World Models for Continuous Control"
+      url: "https://arxiv.org/abs/2310.16828"
+    - authors: "Bruce et al."
+      year: 2024
+      title: "Genie: Generative Interactive Environments"
+      url: "https://arxiv.org/abs/2402.15391"
+    - authors: "Alonso et al."
+      year: 2024
+      title: "Diffusion for World Modeling: Visual Details Matter in Atari (DIAMOND)"
+      url: "https://arxiv.org/abs/2405.12399"
+    - authors: "Cui et al."
+      year: 2024
+      title: "DynaMo: In-Domain Dynamics Pretraining for Visuo-Motor Control"
+      url: "https://arxiv.org/abs/2409.12192"
+    - authors: "NVIDIA et al."
+      year: 2025
+      title: "Cosmos World Foundation Model Platform for Physical AI"
+      url: "https://arxiv.org/abs/2501.03575"
+    - authors: "Wu et al."
+      year: 2022
+      title: "DayDreamer: World Models for Physical Robot Learning"
+      url: "https://arxiv.org/abs/2206.14176"
+
+- id: egocentric
+  title: "Module 5: Egocentric Embodied Learning from Human Video"
+  weeks: "Week 8"
+  core:
+    - authors: "Grauman et al."
+      year: 2021
+      title: "Ego4D: Around the World in 3,000 Hours of Egocentric Video"
+      url: "https://arxiv.org/abs/2110.07058"
+    - authors: "Grauman et al."
+      year: 2023
+      title: "Ego-Exo4D: Understanding Skilled Human Activity from First- and Third-Person Perspectives"
+      url: "https://arxiv.org/abs/2311.18259"
+    - authors: "Yang & Ren"
+      year: 2025
+      title: "Memory Storyboard: Leveraging Temporal Segmentation for Streaming Self-Supervised Learning from Egocentric Videos"
+      url: "https://arxiv.org/abs/2501.12254"
+  additional:
+    - authors: "Sermanet et al."
+      year: 2017
+      title: "Time-Contrastive Networks: Self-Supervised Learning from Video"
+      url: "https://arxiv.org/abs/1704.06888"
+    - authors: "Lee et al."
+      year: 2023
+      title: "STELLA: Continual Audio-Video Pre-training with Spatio-Temporal Localized Alignment"
+      url: "https://arxiv.org/abs/2310.08204"
+
+- id: vla
+  title: "Module 6: Vision-Language-Action (VLA) Models"
+  weeks: "Week 10"
+  core:
+    - authors: "Brohan et al."
+      year: 2023
+      title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
+      url: "https://arxiv.org/abs/2307.15818"
+    - authors: "Kim et al."
+      year: 2024
+      title: "OpenVLA: An Open-Source Vision-Language-Action Model"
+      url: "https://arxiv.org/abs/2406.09246"
+    - authors: "Black et al."
+      year: 2024
+      title: "π0: A Vision-Language-Action Flow Model for General Robot Control"
+      url: "https://arxiv.org/abs/2410.24164"
+    - authors: "Physical Intelligence et al."
+      year: 2025
+      title: "π0.5: A Vision-Language-Action Model with Open-World Generalization"
+      url: "https://arxiv.org/abs/2504.16054"
+  additional:
+    - authors: "NVIDIA et al."
+      year: 2025
+      title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
+      url: "https://arxiv.org/abs/2503.14734"
+    - authors: "Gemini Robotics Team"
+      year: 2025
+      title: "Gemini Robotics: Bringing AI into the Physical World"
+      url: "https://arxiv.org/abs/2503.20020"
+    - authors: "Ross et al."
+      year: 2011
+      title: "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)"
+      url: "https://arxiv.org/abs/1011.0686"
+    - authors: "Hu et al."
+      year: 2022
+      title: "Planning-oriented Autonomous Driving (UniAD)"
+      url: "https://arxiv.org/abs/2212.10156"
+
+- id: agentic-robotics
+  title: "Module 7: Agentic Robotics & Embodied VLM/LLM Agents"
+  weeks: "Weeks 11–12"
+  core:
+    - authors: "Ahn et al."
+      year: 2022
+      title: "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)"
+      url: "https://arxiv.org/abs/2204.01691"
+    - authors: "Liang et al."
+      year: 2022
+      title: "Code as Policies: Language Model Programs for Embodied Control"
+      url: "https://arxiv.org/abs/2209.07753"
+    - authors: "Sumers et al."
+      year: 2023
+      title: "Cognitive Architectures for Language Agents (CoALA)"
+      url: "https://arxiv.org/abs/2309.02427"
+    - authors: "Yang, Yang, Gupta, Han, Fei-Fei & Xie"
+      year: 2024
+      title: "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces (VSI-Bench)"
+      url: "https://arxiv.org/abs/2412.14171"
+  additional:
+    - authors: "Yao et al."
+      year: 2022
+      title: "ReAct: Synergizing Reasoning and Acting in Language Models"
+      url: "https://arxiv.org/abs/2210.03629"
+    - authors: "Wang et al."
+      year: 2023
+      title: "Voyager: An Open-Ended Embodied Agent with Large Language Models"
+      url: "https://arxiv.org/abs/2305.16291"
+    - authors: "Rana et al."
+      year: 2023
+      title: "SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning"
+      url: "https://arxiv.org/abs/2307.06135"
+    - authors: "Chen et al."
+      year: 2024
+      title: "SpatialVLM: Endowing Vision-Language Models with Spatial Reasoning Capabilities"
+      url: "https://arxiv.org/abs/2401.12168"
+    - authors: "Li et al."
+      year: 2024
+      title: "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making"
+      url: "https://arxiv.org/abs/2410.07166"
+
+- id: continual-memory
+  title: "Module 8: Continual Learning, Memory & Long-Horizon Embodiment"
+  weeks: "Weeks 13–14"
+  core:
+    - authors: "Kirkpatrick et al."
+      year: 2016
+      title: "Overcoming Catastrophic Forgetting in Neural Networks (EWC)"
+      url: "https://arxiv.org/abs/1612.00796"
+    - authors: "Dohare et al."
+      year: 2021
+      title: "Continual Backprop: Stochastic Gradient Descent with Persistent Randomness"
+      url: "https://arxiv.org/abs/2108.06325"
+    - authors: "Sridhar et al."
+      year: 2023
+      title: "Cognitive Neuroscience Perspective on Memory: Overview and Summary"
+      url: "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2023.1217093/full"
+    - authors: "Powers et al."
+      year: 2023
+      title: "Evaluating Continual Learning on a Home Robot"
+      url: "https://arxiv.org/abs/2306.02413"
+  additional:
+    - authors: "Finn et al."
+      year: 2017
+      title: "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks (MAML)"
+      url: "https://arxiv.org/abs/1703.03400"
+    - authors: "Ren et al."
+      year: 2021
+      title: "Wandering Within a World: Online Contextualized Few-Shot Learning"
+      url: "https://arxiv.org/abs/2007.04546"
+    - authors: "Wang et al."
+      year: 2021
+      title: "Learning to Prompt for Continual Learning"
+      url: "https://arxiv.org/abs/2112.08654"
+    - authors: "Majumder et al."
+      year: 2023
+      title: "CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization"
+      url: "https://arxiv.org/abs/2310.10134"
