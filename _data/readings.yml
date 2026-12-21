@@ -289,7 +289,7 @@
       url: "https://arxiv.org/abs/2410.07166"
 
 - id: embodied-arch
-  title: "Module 7: Always-Learning Embodied Architectures, Exploration & Self-Modeling"
+  title: "Module 7: Closed-Loop Embodied Architectures, Exploration & Self-Modeling"
   weeks: "Week 11"
   core:
     - authors: "Pathak et al."

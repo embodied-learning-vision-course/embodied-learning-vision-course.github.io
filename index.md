@@ -15,7 +15,7 @@ Past years: {% for past in site.data.course.past_years %}[{{ past.term }}]({{ pa
 
 This graduate course studies how to build embodied agents that perceive, predict, plan, and continually adapt in physical environments. Topics cover generative models, 3D perception, self-supervised video learning, JEPA world models, VLAs, agentic robotics, exploration, and memory.
 
-The course centers on an always-learning embodied architecture (Perceive, JEPA Latent World Model, Plan and Explore, Self and Context Model) and contrasts it with train-then-freeze VLAs and agentic VLM systems. Hands-on tutorials include the open-source `jepa-agent` and `EgoLearn` libraries.
+The course focuses on closed-loop embodied architectures built around JEPA world models, planning, exploration, and online adaptation, contrasted with VLAs and agentic VLM systems. Hands-on tutorials include the open-source `jepa-agent` and `EgoLearn` libraries.
 
 ## Logistics
 

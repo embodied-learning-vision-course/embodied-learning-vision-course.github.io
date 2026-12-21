@@ -4,8 +4,8 @@
   type: lecture
   title: "Introduction and Embodied Architectures"
   topics:
-    - "Embodied learning vs. train-then-freeze foundation models"
-    - "Always-learning architecture: Perceive, JEPA World Model, Plan and Explore, Self and Context Model"
+    - "Closed-loop embodied learning vs. static pretrained foundation models"
+    - "Embodied agent architecture: perception, latent world models, planning, exploration, and memory"
     - "JEPA world models, VLAs, and agentic robotics"
   tutorial:
     number: 1
@@ -127,7 +127,7 @@
   topics:
     - "VLAs: OpenVLA, flow-matching policies (π0, π0.5), GR00T, Gemini Robotics"
     - "Agentic robotics: Code-as-Policies, CoALA, VLM spatial reasoning (VSI-Bench)"
-    - "Comparison with always-learning JEPA world models"
+    - "Comparison with JEPA world models"
   tutorial:
     number: 6
     title: "VLA Fine-Tuning and Evaluation"
@@ -137,11 +137,11 @@
   date: "Mar 30"
   iso_date: "2027-03-30"
   type: lecture
-  title: "Always-Learning Embodied Architectures"
+  title: "Closed-Loop Embodied Agent Architectures"
   topics:
-    - "Closed-loop co-adaptation without episode resets"
-    - "Active and creative exploration (Creator-Appraiser)"
-    - "Self-vs-other modeling and contextual episodic memory"
+    - "Online test-time adaptation and planner-policy-world-model coupling"
+    - "Intrinsic motivation, active exploration, and self-curricula"
+    - "Self-vs-other modeling and episodic context memory"
   seminar:
     number: 1
     theme: "JEPA World Models and Egocentric Learning"
