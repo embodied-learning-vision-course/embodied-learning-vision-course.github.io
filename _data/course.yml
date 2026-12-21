@@ -52,4 +52,4 @@ exams:
   - number: 4
     week: "Week 14"
     date: "Apr 20"
-    covers: "Weeks 10-13 (VLAs, agentic robotics, embodied agent architectures, continual learning and memory)"
+    covers: "Weeks 10-13 (VLAs, agentic robotics, end-to-end planning, continual learning, memory, and test-time training)"

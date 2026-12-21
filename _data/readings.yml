@@ -288,48 +288,60 @@
       title: "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making"
       url: "https://arxiv.org/abs/2410.07166"
 
-- id: embodied-arch
-  title: "Module 7: Closed-Loop Embodied Architectures, Exploration & Self-Modeling"
+- id: e2e-planning
+  title: "Module 7: End-to-End Perception and Planning"
   weeks: "Week 11"
   core:
-    - authors: "Pathak et al."
-      year: 2017
-      title: "Curiosity-driven Exploration by Self-supervised Prediction (ICM)"
-      url: "https://arxiv.org/abs/1705.05363"
-    - authors: "Burda et al."
-      year: 2018
-      title: "Exploration by Random Network Distillation (RND)"
-      url: "https://arxiv.org/abs/1810.12894"
-    - authors: "Sun et al."
-      year: 2020
-      title: "Test-Time Training with Self-Supervision for Generalization under Distribution Shifts"
-      url: "https://arxiv.org/abs/1909.13231"
-    - authors: "Jhunjhunwala, Goldfeder & Lipson"
-      year: 2026
-      title: "Evidence of an Emergent 'Self' in Continual Robot Learning"
-      url: "https://arxiv.org/abs/2603.24350"
-  additional:
-    - authors: "Sukhbaatar et al."
-      year: 2018
-      title: "Intrinsic Motivation and Automatic Curricula via Asymmetric Self-Play"
-      url: "https://arxiv.org/abs/1703.05407"
-    - authors: "Wang et al."
-      year: 2023
-      title: "Voyager: An Open-Ended Embodied Agent with Large Language Models"
-      url: "https://arxiv.org/abs/2305.16291"
     - authors: "Ross et al."
       year: 2011
       title: "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)"
       url: "https://arxiv.org/abs/1011.0686"
+    - authors: "Tamar et al."
+      year: 2016
+      title: "Value Iteration Networks"
+      url: "https://arxiv.org/abs/1602.02867"
+    - authors: "Amos et al."
+      year: 2018
+      title: "Differentiable MPC for End-to-End Planning and Control"
+      url: "https://arxiv.org/abs/1810.13400"
+    - authors: "Zeng et al."
+      year: 2019
+      title: "End-to-End Interpretable Neural Motion Planner"
+      url: "https://arxiv.org/abs/2101.06679"
+    - authors: "Casas et al."
+      year: 2021
+      title: "MP3: A Unified Model to Map, Perceive, Predict and Plan"
+      url: "https://arxiv.org/abs/2101.06806"
+    - authors: "Hu et al."
+      year: 2022
+      title: "Planning-oriented Autonomous Driving (UniAD)"
+      url: "https://arxiv.org/abs/2212.10156"
+  additional:
+    - authors: "Srinivas et al."
+      year: 2018
+      title: "Universal Planning Networks"
+      url: "https://arxiv.org/abs/1804.00645"
+    - authors: "Chaplot et al."
+      year: 2021
+      title: "Differentiable Spatial Planning using Transformers"
+      url: "https://arxiv.org/abs/2112.01010"
+    - authors: "Dinev et al."
+      year: 2022
+      title: "Differentiable Optimal Control via Differential Dynamic Programming"
+      url: "https://arxiv.org/abs/2209.01117"
 
 - id: continual-memory
-  title: "Module 8: Continual Learning, Plasticity & Long-Horizon Memory"
-  weeks: "Weeks 13–14"
+  title: "Module 8: Continual Learning, Memory, and Test-Time Training"
+  weeks: "Weeks 13-14"
   core:
     - authors: "Kirkpatrick et al."
       year: 2016
       title: "Overcoming Catastrophic Forgetting in Neural Networks (EWC)"
       url: "https://arxiv.org/abs/1612.00796"
+    - authors: "Sun et al."
+      year: 2020
+      title: "Test-Time Training with Self-Supervision for Generalization under Distribution Shifts"
+      url: "https://arxiv.org/abs/1909.13231"
     - authors: "Dohare et al."
       year: 2021
       title: "Continual Backprop: Stochastic Gradient Descent with Persistent Randomness"

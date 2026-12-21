@@ -2,11 +2,10 @@
   date: "Jan 19"
   iso_date: "2027-01-19"
   type: lecture
-  title: "Introduction and Embodied Architectures"
+  title: "Introduction"
   topics:
-    - "Closed-loop embodied learning vs. static pretrained foundation models"
-    - "Embodied agent architecture: perception, latent world models, planning, exploration, and memory"
-    - "JEPA world models, VLAs, and agentic robotics"
+    - "Introduction to embodied learning and vision"
+    - "Embodied architectures: JEPA world models, end-to-end planning, VLAs, and agentic robotics"
   tutorial:
     number: 1
     title: "NYU Torch / HPC Cluster"
@@ -16,28 +15,28 @@
   date: "Jan 26"
   iso_date: "2027-01-26"
   type: lecture
-  title: "Generative and Structured Models"
+  title: "Deep Learning for Structured Outputs and Generative Models"
   topics:
-    - "Energy-based models and structured outputs"
+    - "Structured outputs, graphical models, and energy-based models"
     - "Autoregressive models and normalizing flows"
-    - "Diffusion models and flow matching"
+    - "Flow matching and diffusion models"
   tutorial:
     number: 2
-    title: "Embodied Simulators and Diffusion Policies"
+    title: "Embodied Simulators"
     lead: "Jack Lu"
 
 - week: 3
   date: "Feb 2"
   iso_date: "2027-02-02"
   type: lecture
-  title: "3D Vision, Geometry, and Mapping"
+  title: "3D Vision, Physical Grounding, and Mapping"
   exam:
     number: 1
     covers: "Weeks 1-2"
   topics:
-    - "3D network designs, BEV, point clouds, and equivariance"
-    - "Self-supervised depth, optical flow, and mapping"
-    - "3D foundation models and persistent state (DUSt3R, CUT3R, VGGT)"
+    - "3D networks: BEV, voxels, point clouds, equivariance, and sensor fusion"
+    - "Physical grounding: depth, optical flow, and pose"
+    - "Neural and topological mapping; 3D foundation models (DUSt3R, CUT3R, VGGT)"
   tutorial:
     number: 3
     title: "3D Foundation Models and Spatial Grounding"
@@ -47,14 +46,14 @@
   date: "Feb 9"
   iso_date: "2027-02-09"
   type: lecture
-  title: "Self-Supervised Visual and Video Learning"
+  title: "Self-Supervised Representation Learning and Object Discovery"
   topics:
-    - "Contrastive learning, DINOv2, and MAE"
-    - "Object discovery and video representations"
-    - "I-JEPA, V-JEPA, and V-JEPA 2"
+    - "DAE, MAE, energy-based learning, and DINO"
+    - "JEPA, dense motion (PooDLe, Midway), and temporal SSL"
+    - "Object discovery: MaskCut, Slot Attention, and complex-valued autoencoders"
   tutorial:
     number: 4
-    title: "Video SSL and JEPA Probing"
+    title: "Video Learning and SSL"
     lead: "Jack Lu"
 
 - week: 5
@@ -67,14 +66,14 @@
   date: "Feb 23"
   iso_date: "2027-02-23"
   type: lecture
-  title: "JEPA World Models and Latent Planning"
+  title: "World Models: Video, 3D, and JEPA Latent World Models"
   exam:
     number: 2
     covers: "Weeks 3-4"
   topics:
-    - "Pixel/video world models vs. latent JEPA world models"
-    - "Action-conditioned dynamics, latent motion tokens, and latent maps"
-    - "MPC/CEM planning in latent space and policy distillation"
+    - "MPC basics; trajectory and occupancy volume prediction"
+    - "Video and 3D world models (GAIA-1, Genie, DreamZero, Copilot4D)"
+    - "Latent world models and JEPA planning (Dreamer, TD-MPC, DINO-WM, V-JEPA 2, AdaJEPA)"
   tutorial:
     number: 5
     title: "Seeing to World Modeling"
@@ -88,8 +87,8 @@
   speaker: "Ying Wang"
   title: "jepa-agent: Open-Source JEPA World Models"
   topics:
-    - "Architecture, representation geometry, and latent planning"
-    - "Closed-loop test-time adaptation (AdaJEPA)"
+    - "Latent world model architecture, representation geometry, and planning"
+    - "Closed-loop test-time adaptation and the jepa-agent library"
   tutorial:
     number: "Guest"
     title: "jepa-agent Hands-On"
@@ -102,8 +101,8 @@
   speaker: "Yanlai Yang"
   title: "EgoLearn: Egocentric Embodied Learning"
   topics:
-    - "Streaming SSL from first-person video"
-    - "Temporal segmentation, Memory Storyboard, and transfer"
+    - "Streaming self-supervised learning from first-person video"
+    - "Temporal segmentation, Memory Storyboard, and the EgoLearn library"
   tutorial:
     number: "Guest"
     title: "EgoLearn Hands-On"
@@ -125,8 +124,8 @@
     number: 3
     covers: "Weeks 6-8"
   topics:
-    - "VLAs: OpenVLA, flow-matching policies (π0, π0.5), GR00T, Gemini Robotics"
-    - "Agentic robotics: Code-as-Policies, CoALA, VLM spatial reasoning (VSI-Bench)"
+    - "VLAs: OpenVLA, flow-matching policies (π0, π0.5), GR00T, and Gemini Robotics"
+    - "Agentic robotics: Code-as-Policies, CoALA, and VLM spatial reasoning (VSI-Bench)"
     - "Comparison with JEPA world models"
   tutorial:
     number: 6
@@ -137,11 +136,11 @@
   date: "Mar 30"
   iso_date: "2027-03-30"
   type: lecture
-  title: "Closed-Loop Embodied Agent Architectures"
+  title: "End-to-End Perception and Planning"
   topics:
-    - "Online test-time adaptation and planner-policy-world-model coupling"
-    - "Intrinsic motivation, active exploration, and self-curricula"
-    - "Self-vs-other modeling and episodic context memory"
+    - "Imitation learning, diffusion policies, and learnable cost volumes"
+    - "Interpretable perception-prediction-planning architectures (NMP, MP3, UniAD)"
+    - "Value iteration networks, implicit differentiation, and differentiable MPC"
   seminar:
     number: 1
     theme: "JEPA World Models and Egocentric Learning"
@@ -153,7 +152,7 @@
   title: "Agentic Robotics Lab and Seminar 2"
   tutorial:
     number: 7
-    title: "Agentic Robotics: VLM Planner, Skills, and Memory"
+    title: "Agentic Robotics (VLM Planner, Skills, and Memory)"
     lead: "Anjali Gupta"
   seminar:
     number: 2
@@ -163,14 +162,14 @@
   date: "Apr 13"
   iso_date: "2027-04-13"
   type: lecture
-  title: "Continual Learning, Plasticity, and Memory"
+  title: "Continual Learning, Memory, and Test-Time Training"
   topics:
-    - "Catastrophic forgetting, loss of plasticity, and replay"
-    - "Episodic, semantic, and associative memory"
-    - "Developmental and streaming continual learning"
+    - "Parameter regularization (EWC, VCL), replay, distillation, and prompting"
+    - "Continual self-supervised learning from video streams"
+    - "Associative memory, linear attention as memory, and test-time training"
   seminar:
     number: 3
-    theme: "Adaptation, Exploration, and Planning"
+    theme: "End-to-End Planning and World Models"
 
 - week: 14
   date: "Apr 20"
@@ -182,11 +181,11 @@
     covers: "Weeks 10-13"
   tutorial:
     number: 8
-    title: "Memory, Test-Time Adaptation, and Project Clinic"
+    title: "Memory, Test-Time Training, and Project Clinic"
     lead: "Jack Lu"
   seminar:
     number: 4
-    theme: "Continual Learning, Memory, and Embodied Architectures"
+    theme: "Continual Learning, Memory, and Adaptation"
 
 - week: 15
   date: "Apr 27"
