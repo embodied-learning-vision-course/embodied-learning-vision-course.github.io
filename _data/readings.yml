@@ -1,5 +1,5 @@
 - id: intro
-  title: "Module 0: Introduction & Embodied Intelligence"
+  title: "Module 0: Introduction & Embodied AI Architecture"
   weeks: "Week 1"
   core:
     - authors: "Turing"
@@ -25,7 +25,7 @@
       url: "https://www.youtube.com/watch?v=2KMAAmkz9go"
 
 - id: generative
-  title: "Module 1: Generative & Structured Models for Embodied AI"
+  title: "Module 1: Generative & Structured Models"
   weeks: "Week 2"
   core:
     - authors: "LeCun et al."
@@ -226,14 +226,10 @@
       title: "STELLA: Continual Audio-Video Pre-training with Spatio-Temporal Localized Alignment"
       url: "https://arxiv.org/abs/2310.08204"
 
-- id: vla
-  title: "Module 6: Vision-Language-Action (VLA) Models"
+- id: vla-agentic
+  title: "Module 6: VLAs & Agentic Robotics"
   weeks: "Week 10"
   core:
-    - authors: "Brohan et al."
-      year: 2023
-      title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
-      url: "https://arxiv.org/abs/2307.15818"
     - authors: "Kim et al."
       year: 2024
       title: "OpenVLA: An Open-Source Vision-Language-Action Model"
@@ -246,32 +242,6 @@
       year: 2025
       title: "π0.5: A Vision-Language-Action Model with Open-World Generalization"
       url: "https://arxiv.org/abs/2504.16054"
-  additional:
-    - authors: "NVIDIA et al."
-      year: 2025
-      title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
-      url: "https://arxiv.org/abs/2503.14734"
-    - authors: "Gemini Robotics Team"
-      year: 2025
-      title: "Gemini Robotics: Bringing AI into the Physical World"
-      url: "https://arxiv.org/abs/2503.20020"
-    - authors: "Ross et al."
-      year: 2011
-      title: "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)"
-      url: "https://arxiv.org/abs/1011.0686"
-    - authors: "Hu et al."
-      year: 2022
-      title: "Planning-oriented Autonomous Driving (UniAD)"
-      url: "https://arxiv.org/abs/2212.10156"
-
-- id: agentic-robotics
-  title: "Module 7: Agentic Robotics & Embodied VLM/LLM Agents"
-  weeks: "Weeks 11–12"
-  core:
-    - authors: "Ahn et al."
-      year: 2022
-      title: "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)"
-      url: "https://arxiv.org/abs/2204.01691"
     - authors: "Liang et al."
       year: 2022
       title: "Code as Policies: Language Model Programs for Embodied Control"
@@ -285,14 +255,26 @@
       title: "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces (VSI-Bench)"
       url: "https://arxiv.org/abs/2412.14171"
   additional:
+    - authors: "Brohan et al."
+      year: 2023
+      title: "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
+      url: "https://arxiv.org/abs/2307.15818"
+    - authors: "NVIDIA et al."
+      year: 2025
+      title: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots"
+      url: "https://arxiv.org/abs/2503.14734"
+    - authors: "Gemini Robotics Team"
+      year: 2025
+      title: "Gemini Robotics: Bringing AI into the Physical World"
+      url: "https://arxiv.org/abs/2503.20020"
+    - authors: "Ahn et al."
+      year: 2022
+      title: "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances (SayCan)"
+      url: "https://arxiv.org/abs/2204.01691"
     - authors: "Yao et al."
       year: 2022
       title: "ReAct: Synergizing Reasoning and Acting in Language Models"
       url: "https://arxiv.org/abs/2210.03629"
-    - authors: "Wang et al."
-      year: 2023
-      title: "Voyager: An Open-Ended Embodied Agent with Large Language Models"
-      url: "https://arxiv.org/abs/2305.16291"
     - authors: "Rana et al."
       year: 2023
       title: "SayPlan: Grounding Large Language Models using 3D Scene Graphs for Scalable Robot Task Planning"
@@ -306,8 +288,42 @@
       title: "Embodied Agent Interface: Benchmarking LLMs for Embodied Decision Making"
       url: "https://arxiv.org/abs/2410.07166"
 
+- id: embodied-arch
+  title: "Module 7: Always-Learning Embodied Architectures, Exploration & Self-Modeling"
+  weeks: "Week 11"
+  core:
+    - authors: "Pathak et al."
+      year: 2017
+      title: "Curiosity-driven Exploration by Self-supervised Prediction (ICM)"
+      url: "https://arxiv.org/abs/1705.05363"
+    - authors: "Burda et al."
+      year: 2018
+      title: "Exploration by Random Network Distillation (RND)"
+      url: "https://arxiv.org/abs/1810.12894"
+    - authors: "Sun et al."
+      year: 2020
+      title: "Test-Time Training with Self-Supervision for Generalization under Distribution Shifts"
+      url: "https://arxiv.org/abs/1909.13231"
+    - authors: "Jhunjhunwala, Goldfeder & Lipson"
+      year: 2026
+      title: "Evidence of an Emergent 'Self' in Continual Robot Learning"
+      url: "https://arxiv.org/abs/2603.24350"
+  additional:
+    - authors: "Sukhbaatar et al."
+      year: 2018
+      title: "Intrinsic Motivation and Automatic Curricula via Asymmetric Self-Play"
+      url: "https://arxiv.org/abs/1703.05407"
+    - authors: "Wang et al."
+      year: 2023
+      title: "Voyager: An Open-Ended Embodied Agent with Large Language Models"
+      url: "https://arxiv.org/abs/2305.16291"
+    - authors: "Ross et al."
+      year: 2011
+      title: "A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning (DAgger)"
+      url: "https://arxiv.org/abs/1011.0686"
+
 - id: continual-memory
-  title: "Module 8: Continual Learning, Memory & Long-Horizon Embodiment"
+  title: "Module 8: Continual Learning, Plasticity & Long-Horizon Memory"
   weeks: "Weeks 13–14"
   core:
     - authors: "Kirkpatrick et al."

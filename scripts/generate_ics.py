@@ -105,8 +105,14 @@ def build_ics() -> str:
             )
             continue
 
-        summary = f"ELV 2027 Wk {week}: {item['title']}"
+        exam_prefix = f"[Quick Exam {item['exam']['number']}] " if item.get("exam") else ""
+        summary = f"ELV 2027 Wk {week}: {exam_prefix}{item['title']}"
         desc_parts = []
+        if item.get("exam"):
+            ex = item["exam"]
+            desc_parts.append(f"Quick Exam {ex['number']}: {ex['time']} — Covers {ex['covers']}")
+        if item.get("time_budget"):
+            desc_parts.append(f"Pacing: {item['time_budget']}")
         if item.get("speaker"):
             desc_parts.append(f"Guest Speaker: {item['speaker']}")
         if item.get("lecture_topics"):

@@ -2,9 +2,9 @@
 name: Yanlai Yang
 role: Guest lecturer
 order: 2
-badge: "Week 8 · EgoLearn"
-initials: YY
-website: https://agenticlearning.ai/
+email: yy2694@nyu.edu
+website: https://yanlai00.github.io/
+photo: yanlai_yang.jpg
 ---
 
-Ph.D. candidate in the Agentic Learning AI Lab at NYU. Leading the Week 8 guest lecture and hands-on tutorial on **`EgoLearn`** (open-source egocentric embodied learning from human video).
+Ph.D. student in Computer Science at NYU Courant (CILVR / Agentic Learning AI Lab), researching continual and egocentric visual learning.

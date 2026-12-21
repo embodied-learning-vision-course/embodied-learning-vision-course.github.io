@@ -7,17 +7,24 @@ nav_order: 3
 # Spring 2027 Schedule
 {:.no_toc}
 
-Lectures and tutorials meet **{{ site.data.course.logistics.meeting_time }}**. Every hands-on tutorial runs right after its matching lecture—never before.
+Classes meet **{{ site.data.course.logistics.meeting_time }}**.
 
 [Download / Subscribe (.ics)]({{ site.data.course.logistics.calendar_ics }}){: .btn .btn-primary .mr-2 }
-[View Readings](/readings){: .btn .mr-2 }
-[Book Office Hours](/staff){: .btn }
+[Readings](/readings){: .btn .mr-2 }
+[Office Hours](/staff){: .btn }
 
 ---
 
 {% for item in site.data.schedule %}
 <div class="schedule-card">
   <h3 id="week-{{ item.week }}">Week {{ item.week }} &middot; {{ item.date }}</h3>
+  {%- if item.exam %}
+  <div class="schedule-meta">
+    <span class="label label-yellow">Quick Exam {{ item.exam.number }}</span>
+    <strong>{{ item.exam.time }}</strong> &mdash; <em>{{ item.exam.covers }}</em>
+  </div>
+  {%- endif %}
+
   <div class="schedule-meta">
     {%- if item.type == "holiday" -%}
       <span class="label label-yellow">No Class</span>
@@ -51,6 +58,10 @@ Lectures and tutorials meet **{{ site.data.course.logistics.meeting_time }}**. E
     <strong>{{ item.seminar.theme }}</strong>
     <em>({{ item.seminar.duration }})</em>
   </div>
+  {%- endif %}
+
+  {%- if item.time_budget %}
+  <p class="fs-2 text-grey-dk-000"><em>Pacing: {{ item.time_budget }}</em></p>
   {%- endif %}
 
   {%- if item.lecture_topics %}

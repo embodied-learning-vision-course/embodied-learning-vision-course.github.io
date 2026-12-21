@@ -7,7 +7,7 @@ nav_order: 4
 # Reading List (Spring 2027)
 {:.no_toc}
 
-Readings are organized by module and updated through 2026 to cover foundations alongside **JEPA embodied world models**, **egocentric learning**, **VLAs**, **agentic robotics**, and **continual memory**. For weekly paper reviews, pick any paper from the current module's **Core** or **Additional** list.
+Readings are organized by module. Students are expected to read the **Core Readings** ahead of class in preparation for lectures, discussions, and the four in-class quick exams.
 
 ## Modules
 {: .no_toc .text-delta }

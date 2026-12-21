@@ -6,8 +6,6 @@ nav_order: 6
 
 # Course Staff & Office Hours
 
-Use the **Book Office Hours** button on any staff card below to reserve a 1-on-1 or team slot directly through Google Calendar.
-
 ## Instructor
 
 {% assign instructors = site.staffers | where: 'role', 'Instructor' %}
